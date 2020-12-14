@@ -4,7 +4,9 @@ La información de este data set se recopiló de distintas fuentes: Cleveland Cl
 
 # Motivo de la elección
 Solo en 2012, murieron más de 17 millones de personas en el mundo por enfermedades cardiovasculares, según datos oficiales de la Organización Mundial de la Salud, convirtiéndose en una de las principales causa de den función a nivel mundial. Las enfermedades cardiovasculares son un conjunto del trastorno del corazón y los vasos sanguíneos. Disponer de datos que expliquen la naturaleza de estas enfermedades es de máxima relevancia. Pero tenemos que convertir esos datos en información para que se les consiga dar una utilidad real.
+
 Hemos escogido este data set porque se centra en el estudio de las enfermedades cardiovasculares y queremos comprobar cómo la aplicación de las técnicas de análisis de datos pueden ser útiles a la hora de identificar y lidiar con enfermedades de este tipo.
+
 Gracias al análisis de datos, información veraz, recopilada de fuentes fiables, con datos una cantidad ingente de datos reales, puede arrogar conclusiones concisas que nos ayuden en el día a día en un campo tan complejo e importante como el de la medicina. 
 
 # Descripción del data set
